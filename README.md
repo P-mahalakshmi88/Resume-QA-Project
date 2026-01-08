@@ -48,28 +48,6 @@ This system extracts information from uploaded resumes and answers questions in 
 
 ---
 
-## 🗃️ Project Structure
-
-```
-
-Resume-QA-Project/
-│
-├─ app.py                 # Flask application
-├─ model.py               # NLP question-answering logic
-├─ requirements.txt       # Python dependencies
-├─ templates/
-│   ├─ index.html         # Home page
-│   ├─ resumeqa.html      # Resume Q&A page
-│   ├─ about.html
-│   ├─ contact.html
-├─ static/
-│   ├─ style.css
-│   └─ script.js
-├─ uploads/               # Temporary uploaded resumes
-
-````
-
----
 
 ## 🔄 How it Works
 
@@ -143,7 +121,3 @@ python app.py
 * Support for more file types (DOCX, TXT)
 * Multi-resume comparison
 * Deployment as a web app with login authentication
-
-
-Do you want me to do that?
-```
