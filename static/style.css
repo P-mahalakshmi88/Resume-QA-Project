@@ -1,0 +1,197 @@
+/* ==================== GLOBAL STYLES ==================== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+.navbar {
+  background: #2c3e50;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #1abc9c;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(120deg, #3498db, #2ecc71);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #3498db;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #2980b9;
+}
+
+.content {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* ==================== HOME PAGE ==================== */
+.qa-section {
+  margin-top: 30px;
+}
+
+#answer {
+  margin-top: 15px;
+  padding: 15px;
+  background: #ecf0f1;
+  border-left: 4px solid #3498db;
+}
+
+/* ==================== ABOUT PAGE ==================== */
+.about-page .intro {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: rgba(6, 1, 26, 0.341);
+  font-weight: bold;
+  
+}
+
+.timeline {
+  display: grid;
+  gap: 20px;
+}
+
+.timeline-item {
+  background:  #3498db;
+  padding: 20px;
+  border-left: 5px solid #3498db;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.timeline-item:hover {
+  transform: translateX(5px);
+}
+
+/* ==================== RESUME Q&A PAGE ==================== */
+.resumeqa-page .upload-box {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.upload-result {
+  margin-top: 10px;
+  font-weight: bold;
+  color: green;
+}
+
+.chatbox {
+  border: 1px solid black;
+  border-radius: 20px;
+  background: #fff;
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+}
+
+.chat-messages {
+  border: 1px solid beige;
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+.chat-message {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  max-width: 70%;
+}
+
+.chat-message.user {
+  background: #3498db;
+  border-radius: 20px;
+  color: white;
+  margin-left: auto;
+}
+
+.chat-message.bot {
+  background: #ecf0f1;
+  margin-right: auto;
+}
+
+.chat-input {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  outline: none;
+}
+
+.chat-input button {
+  border-radius: 0;
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.chat-input button:hover {
+  background: #2980b9;
+  border-radius: 20px;
+}
+

@@ -1,0 +1,37 @@
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home - Resume Q&A</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <nav>
+    <a href="/" class="active">Home</a>
+    <a href="/about">About</a>
+    <a href="/resumeqa">Resume Q&A</a>
+    <a href="/contact">Contact</a>
+  </nav>
+
+  <main class="container">
+    <h1>Welcome to Resume Q&A System</h1>
+    <p>
+      Upload your resume and ask questions like:
+      <i>"What are the candidate’s skills?"</i> or
+      <i>"Where did they study?"</i>
+    </p>
+    <a href="/resumeqa" class="btn">Try Resume Q&A</a>
+  </main>
+</body>
+</html> -->
+
+
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>Welcome to Resume Q&A</h1>
+  <p>Upload your resume, ask questions, and get instant answers about your skills, experience, and achievements.</p>
+  <a href="/resumeqa" class="btn">Get Started</a>
+</section>
+{% endblock %}

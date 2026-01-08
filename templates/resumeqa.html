@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="content resumeqa-page">
+  <h2>Resume Q&A</h2>
+  <p class="intro">Upload your resume and interact with it like a conversation.</p>
+
+  <div class="upload-box">
+    <form id="uploadForm" enctype="multipart/form-data">
+      <input type="file" id="resumeFile" name="resume" accept=".pdf,.doc,.docx" required>
+      <button type="submit" class="btn">📂 Upload Resume</button>
+    </form>
+    <div id="uploadResult" class="upload-result"></div>
+  </div>
+
+  <div class="chatbox">
+    <div id="chatMessages" class="chat-messages"></div>
+    <div class="chat-input">
+      <input type="text" id="question" placeholder="Ask something about your resume...">
+      <button type="button" class="btn" onclick="askQuestion()">Send</button>
+    </div>
+  </div>
+</section>
+{% endblock %}

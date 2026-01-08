@@ -1,0 +1,200 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="contact-section">
+  <div class="contact-container">
+    <div class="left-section">
+      <h2 class="heading">Get In Touch</h2>
+      <p class="subtext">Let's connect and collaborate</p>
+
+      <div class="contact-info">
+        <div class="info-item">
+          <div class="icon-circle"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:mahalakshmipilli773@gmail.com">mahalakshmipilli773@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon-circle"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:+919963877791">+91 99638 77791</a>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <h4>Location</h4>
+            <p>Kakinada, Andhra Pradesh, India</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon-circle"><i class="fa-solid fa-paper-plane"></i></div>
+          <div>
+            <h4>Quick Email</h4>
+            <a href="mailto:mahalakshmipilli773@gmail.com" class="send-btn">
+              <i class="fa-solid fa-envelope"></i> Send Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-section">
+      <h3>Connect with me</h3>
+      <div class="social-buttons">
+        <a href="https://github.com/P-mahalakshmi88" target="_blank" class="social-btn github">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/mahalakshmi-pilli-658126291" target="_blank" class="social-btn linkedin">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="mailto:mahalakshmipilli773@gmail.com" class="social-btn email">
+          <i class="fa-solid fa-envelope"></i> Email
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ✅ Font Awesome v6 (latest version with solid & brand icons) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js" crossorigin="anonymous"></script>
+
+<style>
+body {
+  background-color: white;
+  color: black;
+  font-family: "Poppins", sans-serif;
+}
+.contact-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+.left-section {
+  flex: 1 1 50%;
+}
+.right-section {
+  flex: 1 1 40%;
+  margin-left: auto;
+}
+.heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #8e2de2, #4a00e0);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.subtext {
+  color: #aaa;
+  margin-bottom: 40px;
+}
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.icon-circle {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  color: #fff;
+}
+.info-item h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+.info-item a,
+.info-item p {
+  color: #00c6ff;
+  text-decoration: none;
+  font-size: 15px;
+}
+.send-btn {
+  display: inline-block;
+  margin-top: 5px;
+  background: linear-gradient(135deg, #00c6ff, #8e2de2);
+  color: #fff !important;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.send-btn:hover {
+  opacity: 0.9;
+}
+.right-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #00c6ff;
+}
+.social-buttons {
+  display: flex;
+  flex-direction: column;   /* stack vertically */
+  gap: 15px;               /* space between buttons */
+  align-items: flex-start;  /* align to left */
+}
+
+.social-btn {
+  background: #0077b5;
+  color: black;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.social-btn:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.15);
+}
+.github i {
+  color: #fff;
+}
+.linkedin i {
+  color: #0077b5;
+}
+.email i {
+  color: #00c6ff;
+}
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .right-section {
+    margin-left: 0;
+    margin-top: 40px;
+  }
+}
+</style>
+{% endblock %}
