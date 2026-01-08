@@ -1,8 +1,4 @@
-Absolutely! I can help you create a **professional, detailed README** for your **Resume Question Answering project**, following the same style as your MERN project README. Here’s a **complete example** you can use directly:
 
----
-
-```markdown
 # Resume Question Answering – NLP Application
 
 A Natural Language Processing (NLP) web application that allows users to upload resumes and ask questions about the content. Built with **Python, Flask, and Hugging Face Transformers** for real-time resume question answering.
